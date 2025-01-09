@@ -39,7 +39,7 @@ Terminalを開き、以下を入力します。
 % brew install git  
 % rm -rf rfriends_macos  
 % git clone https://github.com/rfriends/rfriends_macos.git  
-``  
+```  
 ## ４．rfriends3のインストール  
   
 以下を入力し、インストールを行う。各種ツールがインストールされ、ホームディレクトリにrfriends3ディレクトリが作成される。  
